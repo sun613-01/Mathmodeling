@@ -1,0 +1,34 @@
+{
+  "name": "math-modeling",
+  "version": "1.0.0",
+  "description": "数学建模竞赛辅助插件 - 问题分析、模型选择、代码生成、论文撰写、仿真优化",
+  "author": {
+    "name": "Your Name",
+    "email": "your@email.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "数学建模",
+    "mathematical-modeling",
+    "MCM",
+    "ICM",
+    "国赛",
+    "美赛",
+    "优化",
+    "预测",
+    "评价",
+    "仿真",
+    "simulation",
+    "discrete-event",
+    "bayesian-optimization"
+  ],
+  "mcpServers": {
+    "jupyter": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["-m", "jupyter_mcp"],
+      "env": {},
+      "description": "Jupyter MCP - 用于快速验证代码和可视化"
+    }
+  }
+}

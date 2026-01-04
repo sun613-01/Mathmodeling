@@ -1,0 +1,23 @@
+{
+  "name": "math-modeling-marketplace",
+  "owner": {
+    "name": "Your Name",
+    "url": "https://github.com/yourusername"
+  },
+  "metadata": {
+    "description": "数学建模竞赛辅助插件市场",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "math-modeling",
+      "description": "数学建模竞赛辅助插件 - 题目分析、模型选择、代码生成、论文撰写。支持国赛/美赛，包含优化、预测、评价等常用模型。",
+      "version": "1.0.0",
+      "author": {
+        "name": "Your Name"
+      },
+      "tags": ["数学建模", "MCM", "ICM", "国赛", "美赛", "优化", "预测", "评价"],
+      "source": "./plugins/math-modeling"
+    }
+  ]
+}
